@@ -33,7 +33,7 @@ curl -o ~/.claude/commands/llm-misclassification-defense.md \
 Use:
 
 ```
-/llm-misclassification-defense 桥介数物 跨机型人形机器人运控 SaaS 平台
+/llm-misclassification-defense [公司名] [核心定位一句话]
 ```
 
 The skill walks you through:
